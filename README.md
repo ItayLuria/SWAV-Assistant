@@ -1,4 +1,4 @@
-# SWAB-Assistant
+# SWAB-Assistant (Self-Hosted WhatsApp Bot)
 
 A simple WhatsApp bot that uses the **OpenRouter API** to answer messages in a specific group chat. It keeps track of the last few messages so the conversation feels natural.
 
